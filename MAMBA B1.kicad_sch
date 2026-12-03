@@ -5303,13 +5303,29 @@
 	)
 	(wire
 		(pts
-			(xy 180.34 63.5) (xy 180.34 60.96)
+			(xy 182.88 63.5) (xy 182.88 60.96)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "35f10064-c5e2-43e3-86e8-0bc3dd3986ef")
+		(uuid "e16d2461-ca8f-409f-bba7-71787bf067ee")
+	)
+	(wire
+		(pts
+			(xy 182.88 60.96) (xy 180.34 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a444ea5e-1a60-45ad-b938-726642e527d1")
+	)
+	(junction
+		(at 182.88 63.5)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "7ca9677d-375e-40e3-89f5-484deb102676")
 	)
 	(wire
 		(pts

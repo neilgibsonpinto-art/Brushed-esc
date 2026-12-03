@@ -1,6 +1,6 @@
 ** Drc report for MAMBA B1.kicad_pcb **
-** Created on 2026-11-11T23:44:15 **
-** Report includes: Errors, Warnings **
+** Created on 2026-12-03T12:21:47 **
+** Report includes: Errors, Warnings, Exclusions **
 
 ** Found 0 DRC violations **
 
@@ -11,7 +11,6 @@
 ** Ignored checks **
     - Thermal relief connection to zone incomplete
     - Footprint has no courtyard defined
-    - Track endpoint not centered on via
     - Tuning profile track geometries
     - Footprint doesn't match symbol's footprint filters
     - Silkscreen clearance
